@@ -1,0 +1,18 @@
+{
+    "models": [
+        {
+            "Flux-Dev": {
+                "description": "Flux is a model that can generate images and videos.",
+                "endpoint": "fal-ai/flux/dev"
+            },
+            "Imagen4-Preview": {
+                "description": "Imagen 4 is designed to generate high-quality images with enhanced detail, richer lighting, and fewer artifacts. The model excels at: Capturing fine details and textures, Rendering diverse art styles from photorealism to animation",
+                "endpoint": "fal-ai/imagen4/preview"
+            },
+            "Recraft-V3-Text-To-Image": {
+                "description": "Recraft V3 is a text-to-image model with the ability to generate long texts, vector art, images in brand style within images - a good choice if a text has to be written in an image",
+                "endpoint": "fal-ai/recraft/v3/text-to-image"
+            }
+        }
+    ]
+}

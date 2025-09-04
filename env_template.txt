@@ -1,0 +1,7 @@
+# API Keys
+FAL_KEY=your_fal_api_key_here
+GOOGLE_API_KEY=your_google_api_key_here
+
+# Application Settings
+DEBUG=True
+SECRET_KEY=your_secret_key_here 
